@@ -1,0 +1,55 @@
+body {
+    background: black;
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-position: center;  
+    font-family:'Courier New', Courier, monospace;
+  }
+
+  .header {
+    position:fixed;
+    top: 4;
+    left: 200px;
+    right: 0;
+    z-index: 99;
+    border-bottom: var(--border);
+    background-color: var(--bg);
+
+}
+
+
+
+
+h1 {
+    text-align: center;
+    color: #fff;
+}
+
+
+h2 {
+    color: #fff;
+    text-align: center;
+   
+}
+
+li {
+    color: #FFFFFF;
+    border-bottom: 2px solid #ff0000;
+    padding-bottom: 13px;
+    margin-bottom: 20px;
+}
+
+p {
+    color: #FFFFFF;
+    
+}
+
+#s1 {
+    background-color: black;
+    display: flex;
+    align-items: center;
+}
+
+section h2 {
+    color: #fff;
+}

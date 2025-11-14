@@ -1,0 +1,65 @@
+*{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+
+figcaption {
+    color: rgb(233, 9, 114);
+}
+
+
+
+h2 {
+    color: #0054FF;
+}
+
+
+
+body {
+    background-color: black;
+}
+
+
+.menu {
+    background-color: #0054FF;   /* só pra testar */
+    padding: 10px 0;
+    position: fixed;         /* fica fixo no topo */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+  }
+  
+  .nav-menu {
+    list-style: none;        /* remove bolinhas da lista */
+    margin: 0;
+    padding: 0;
+  
+    display: flex;           /* coloca os itens em linha */
+    justify-content: center; /* centraliza na horizontal */
+    gap: 100px;               /* espaço entre os itens */
+  }
+  
+  .nav-menu li a {
+    text-decoration: none;
+    color: rgb(247, 247, 247);
+    font-weight: bold;
+    font-size: 14px;
+
+  }
+  
+  .nav-menu li a:hover {
+    color: #FF9101;
+  }
+
+
+
+
+
+  
+
+
+
+
+
